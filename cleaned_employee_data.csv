@@ -1,0 +1,201 @@
+Employee_ID,Name,Age,Department,Job_Role,Education,Experience_Years,Joining_Year,Salary_INR,Performance_Score,Job_Satisfaction,Projects_Completed,Training_Hours,Overtime,Remote_Work
+EMP1001,Employee_1,32,HR,HR Executive,B.Sc,7,2018,78516,91,3.4,5,21.0,Yes,No
+EMP1002,Employee_2,23,OPERATIONS,Process Associate,B.Com,3,2022,55161,45,2.4,5,48.0,No,No
+EMP1003,Employee_3,28,FINANCE,Financial Analyst,MCA,10,2015,104328,77,2.9,8,24.0,Yes,Yes
+EMP1004,Employee_4,22,SALES,Sales Analyst,MCA,0,2025,28193,46,3.0,3,40.0,No,No
+EMP1005,Employee_5,33,IT,Software Engineer,M.Tech,7,2018,85915,74,2.4,5,13.0,No,No
+EMP1006,Employee_6,23,IT,Software Engineer,MCA,3,2022,58949,64,2.4,5,42.0,Yes,Yes
+EMP1007,Employee_7,26,IT,Data Analyst,B.Sc,5,2020,68658,59,3.1,5,52.0,No,Yes
+EMP1008,Employee_8,26,OPERATIONS,Operations Executive,MBA,7,2019,72425,69,2.9,4,26.0,No,Yes
+EMP1009,Employee_9,22,SALES,Sales Executive,B.Sc,3,2022,52470,56,3.4,4,58.0,No,No
+EMP1010,Employee_10,23,FINANCE,Finance Executive,B.Tech,2,2024,47938,57,2.2,2,57.0,No,No
+EMP1011,Employee_11,31,IT,Data Analyst,MCA,8,2018,88784,81,2.7,6,57.0,No,No
+EMP1012,Employee_12,23,OPERATIONS,Process Associate,B.Tech,2,2023,40000,70,2.8,2,6.0,Yes,Yes
+EMP1013,Employee_13,27,FINANCE,Financial Analyst,M.Tech,8,2018,81633,90,3.7,7,28.0,No,Yes
+EMP1014,Employee_14,21,IT,BI Analyst,B.Com,1,2025,48844,65,2.2,3,12.0,No,No
+EMP1015,Employee_15,27,IT,Software Engineer,MBA,1,2025,45766,49,3.2,3,15.0,Yes,No
+EMP1016,Employee_16,29,IT,BI Analyst,MBA,1,2025,47202,58,3.0,2,17.0,No,No
+EMP1017,Employee_17,25,HR,Recruiter,MCA,5,2020,55884,94,4.3,4,21.0,Yes,Yes
+EMP1018,Employee_18,23,SALES,Sales Analyst,MBA,2,2023,39404,71,2.2,5,12.0,No,No
+EMP1019,Employee_19,28,HR,HR Analyst,MBA,8,2017,83175,75,2.5,7,25.0,Yes,Yes
+EMP1020,Employee_20,24,IT,Data Analyst,B.Tech,3,2022,64305,80,2.3,2,22.0,No,Yes
+EMP1021,Employee_21,25,SALES,Sales Executive,B.Com,0,2025,38763,51,1.7,2,34.0,No,No
+EMP1022,Employee_22,22,IT,Support Engineer,B.Tech,3,2022,53500,57,4.4,4,22.0,Yes,No
+EMP1023,Employee_23,28,IT,Data Analyst,MBA,0,2025,42948,69,2.0,3,50.0,Yes,No
+EMP1024,Employee_24,30,HR,HR Executive,B.Com,4,2021,58860,54,2.3,4,51.0,Yes,Yes
+EMP1025,Employee_25,31,SALES,Sales Executive,MBA,3,2022,51489,45,4.1,5,35.0,No,Yes
+EMP1026,Employee_26,35,FINANCE,Accountant,B.Tech,7,2018,74960,85,1.6,5,42.0,Yes,No
+EMP1027,Employee_27,35,IT,Support Engineer,B.Tech,7,2019,84690,76,3.6,5,36.0,No,No
+EMP1028,Employee_28,26,SALES,Sales Executive,MBA,6,2019,72140,74,1.9,4,15.0,No,Yes
+EMP1029,Employee_29,23,SALES,Sales Analyst,B.Tech,2,2024,42636,57,4.0,2,49.0,Yes,Yes
+EMP1030,Employee_30,27,IT,Software Engineer,B.Tech,0,2026,42916,53,1.3,4,29.0,No,Yes
+EMP1031,Employee_31,25,SALES,Sales Analyst,B.Tech,0,2026,30809,50,1.6,3,37.0,No,No
+EMP1032,Employee_32,32,IT,BI Analyst,M.Tech,10,2016,101178,79,2.6,7,42.0,Yes,Yes
+EMP1033,Employee_33,30,IT,BI Analyst,MBA,2,2023,52245,57,3.8,5,45.0,Yes,Yes
+EMP1034,Employee_34,28,OPERATIONS,Operations Executive,B.Sc,5,2021,62100,66,3.0,3,12.0,Yes,Yes
+EMP1035,Employee_35,26,OPERATIONS,Process Associate,B.Tech,6,2019,67997,65,2.7,5,15.0,No,Yes
+EMP1036,Employee_36,31,FINANCE,Financial Analyst,B.Sc,5,2020,62548,65,4.1,5,26.0,No,Yes
+EMP1037,Employee_37,27,HR,HR Executive,MCA,5,2021,67838,45,4.7,3,55.0,No,No
+EMP1038,Employee_38,32,IT,Support Engineer,MBA,5,2020,69280,77,3.5,3,28.0,No,Yes
+EMP1039,Employee_39,25,SALES,Sales Analyst,B.Tech,2,2024,39716,65,2.5,2,45.0,No,No
+EMP1040,Employee_40,32,HR,HR Executive,B.Tech,5,2021,63439,69,2.7,6,21.0,No,Yes
+EMP1041,Employee_41,29,IT,Software Engineer,B.Tech,7,2018,83065,78,2.0,6,16.0,No,No
+EMP1042,Employee_42,38,SALES,Sales Analyst,MBA,10,2015,95544,88,3.1,7,50.0,Yes,No
+EMP1043,Employee_43,33,IT,Support Engineer,MCA,10,2016,101976,78,1.7,9,36.0,Yes,No
+EMP1044,Employee_44,28,OPERATIONS,Operations Analyst,B.Tech,1,2024,42275,53,3.4,4,19.0,Yes,No
+EMP1045,Employee_45,30,IT,BI Analyst,B.Tech,4,2021,68015,72,4.6,6,20.0,Yes,Yes
+EMP1046,Employee_46,21,SALES,Sales Executive,B.Tech,0,2025,36273,57,3.6,1,58.0,No,Yes
+EMP1047,Employee_47,21,HR,HR Executive,M.Tech,0,2026,26419,75,2.6,3,26.0,No,No
+EMP1048,Employee_48,25,SALES,Sales Analyst,B.Tech,4,2022,59239,83,3.4,6,32.0,Yes,No
+EMP1049,Employee_49,24,SALES,Sales Analyst,MCA,2,2023,48766,70,4.3,3,24.0,Yes,No
+EMP1050,Employee_50,23,IT,Software Engineer,MBA,3,2022,51749,56,4.3,4,37.0,No,No
+EMP1051,Employee_51,21,OPERATIONS,Operations Executive,B.Sc,2,2023,44865,55,2.2,3,14.0,No,No
+EMP1052,Employee_52,25,FINANCE,Finance Executive,B.Tech,0,2025,40725,45,3.4,3,44.0,Yes,No
+EMP1053,Employee_53,26,OPERATIONS,Process Associate,B.Tech,0,2025,33357,58,3.0,2,36.0,No,Yes
+EMP1054,Employee_54,29,OPERATIONS,Process Associate,MBA,4,2022,49770,45,3.6,3,54.0,Yes,No
+EMP1055,Employee_55,28,SALES,Sales Analyst,MCA,5,2020,70654,65,3.3,6,37.0,Yes,No
+EMP1056,Employee_56,21,OPERATIONS,Operations Executive,MBA,2,2024,40363,58,1.1,3,6.0,No,Yes
+EMP1057,Employee_57,33,IT,Support Engineer,B.Com,8,2017,94176,64,2.7,7,37.0,No,No
+EMP1058,Employee_58,29,IT,Support Engineer,B.Tech,4,2022,59077,75,3.2,6,37.0,Yes,Yes
+EMP1059,Employee_59,34,IT,Software Engineer,M.Tech,7,2018,85927,65,1.9,7,45.0,No,No
+EMP1060,Employee_60,21,HR,HR Analyst,MCA,0,2026,31580,58,3.5,3,17.0,No,Yes
+EMP1061,Employee_61,31,HR,Recruiter,B.Tech,4,2021,60229,95,1.8,4,34.0,No,No
+EMP1062,Employee_62,21,IT,Data Analyst,Unknown,2,2024,52901,45,2.4,2,37.0,No,No
+EMP1063,Employee_63,21,FINANCE,Financial Analyst,MBA,0,2026,32858,54,4.1,1,17.0,No,Yes
+EMP1064,Employee_64,25,HR,Recruiter,B.Com,3,2023,52540,60,2.3,3,56.0,No,No
+EMP1065,Employee_65,31,IT,Support Engineer,MBA,4,2022,64544,61,3.5,6,30.0,No,No
+EMP1066,Employee_66,30,SALES,Sales Executive,MCA,6,2020,69719,81,1.6,7,26.0,Yes,No
+EMP1067,Employee_67,21,IT,Data Analyst,MBA,0,2026,34814,66,4.7,4,43.0,Yes,Yes
+EMP1068,Employee_68,21,FINANCE,Finance Executive,B.Tech,2,2023,44374,69,2.8,5,6.0,Yes,Yes
+EMP1069,Employee_69,23,IT,Support Engineer,B.Sc,1,2025,49970,51,3.1,2,42.0,No,Yes
+EMP1070,Employee_70,35,OPERATIONS,Operations Executive,M.Tech,8,2017,76252,100,3.1,8,43.0,Yes,No
+EMP1071,Employee_71,30,FINANCE,Accountant,B.Tech,9,2016,93496,64,3.5,7,30.0,No,No
+EMP1072,Employee_72,32,IT,BI Analyst,Unknown,5,2020,76673,60,1.8,6,50.0,No,No
+EMP1073,Employee_73,34,IT,Data Analyst,B.Sc,9,2016,95173,84,3.0,5,54.0,Yes,No
+EMP1074,Employee_74,24,FINANCE,Financial Analyst,B.Sc,2,2023,51314,62,2.5,5,19.0,No,No
+EMP1075,Employee_75,28,FINANCE,Accountant,MBA,7,2019,78030,81,1.6,5,38.0,No,No
+EMP1076,Employee_76,35,FINANCE,Financial Analyst,M.Tech,7,2019,83842,92,3.8,4,46.0,No,Yes
+EMP1077,Employee_77,24,FINANCE,Finance Executive,B.Tech,1,2025,41381,57,2.7,2,59.0,Yes,No
+EMP1078,Employee_78,28,IT,BI Analyst,B.Tech,5,2020,71449,71,3.2,4,48.0,No,Yes
+EMP1079,Employee_79,27,HR,Recruiter,B.Tech,6,2020,71521,67,3.1,4,53.0,No,No
+EMP1080,Employee_80,28,IT,BI Analyst,MCA,1,2025,44741,64,2.7,2,44.0,No,No
+EMP1081,Employee_81,32,OPERATIONS,Process Associate,MBA,10,2016,96017,82,4.6,7,15.0,No,No
+EMP1082,Employee_82,28,SALES,Sales Analyst,B.Tech,9,2017,91441,79,3.0,8,7.0,No,Yes
+EMP1083,Employee_83,23,HR,HR Analyst,MCA,1,2025,39050,63,1.8,3,10.0,No,Yes
+EMP1084,Employee_84,32,IT,Support Engineer,MCA,9,2016,97502,92,2.7,6,13.0,No,Yes
+EMP1085,Employee_85,25,HR,HR Analyst,MCA,0,2026,33674,45,3.4,2,10.0,No,Yes
+EMP1086,Employee_86,34,HR,HR Analyst,M.Tech,7,2018,81234,80,3.4,5,13.0,Yes,Yes
+EMP1087,Employee_87,25,FINANCE,Financial Analyst,B.Tech,0,2025,38209,52,2.1,4,34.0,No,No
+EMP1088,Employee_88,31,SALES,Sales Analyst,MCA,8,2017,79331,88,3.7,7,35.0,No,No
+EMP1089,Employee_89,38,OPERATIONS,Operations Executive,B.Com,10,2015,100536,82,1.6,6,36.0,No,Yes
+EMP1090,Employee_90,33,SALES,Sales Analyst,MCA,5,2020,62761,83,3.9,6,45.0,Yes,Yes
+EMP1091,Employee_91,31,IT,Data Analyst,MBA,6,2020,78648,66,1.9,7,54.0,No,Yes
+EMP1092,Employee_92,37,FINANCE,Financial Analyst,MCA,9,2017,96050,60,2.8,7,16.0,No,No
+EMP1093,Employee_93,29,FINANCE,Accountant,MBA,6,2020,72115,84,3.9,6,12.0,No,No
+EMP1094,Employee_94,30,SALES,Sales Executive,B.Tech,9,2016,89137,74,3.1,8,12.0,Yes,No
+EMP1095,Employee_95,27,FINANCE,Accountant,B.Com,2,2024,45854,45,3.7,2,54.0,No,No
+EMP1096,Employee_96,21,SALES,Sales Executive,M.Tech,1,2025,35677,58,3.5,4,32.0,No,No
+EMP1097,Employee_97,35,SALES,Account Manager,M.Tech,8,2017,85730,77,4.0,7,24.0,Yes,No
+EMP1098,Employee_98,35,HR,HR Analyst,B.Tech,7,2018,78820,84,3.8,4,51.0,No,Yes
+EMP1099,Employee_99,37,IT,Software Engineer,B.Tech,9,2016,92680,91,2.6,7,11.0,No,No
+EMP1100,Employee_100,25,IT,Data Analyst,B.Tech,6,2019,75892,74,3.5,4,15.0,No,Yes
+EMP1101,Employee_101,32,IT,Support Engineer,MBA,8,2018,91043,70,1.8,6,24.0,No,No
+EMP1102,Employee_102,28,SALES,Sales Executive,MCA,3,2022,45637,67,3.0,4,20.0,No,Yes
+EMP1103,Employee_103,29,HR,HR Analyst,B.Tech,3,2022,48827,66,3.7,4,8.0,No,No
+EMP1104,Employee_104,28,SALES,Account Manager,B.Com,0,2026,29472,61,3.1,4,10.0,No,No
+EMP1105,Employee_105,34,OPERATIONS,Operations Analyst,MCA,7,2019,73949,67,3.4,6,26.0,No,No
+EMP1106,Employee_106,22,IT,Data Analyst,MBA,2,2023,47832,57,2.8,4,30.0,Yes,No
+EMP1107,Employee_107,34,HR,HR Executive,B.Com,6,2020,65579,78,3.9,5,7.0,No,Yes
+EMP1108,Employee_108,21,FINANCE,Financial Analyst,B.Com,1,2024,40471,70,2.9,3,45.0,No,Yes
+EMP1109,Employee_109,24,IT,Data Analyst,B.Com,1,2024,49723,68,2.6,2,46.0,No,Yes
+EMP1110,Employee_110,29,IT,Data Analyst,B.Tech,6,2020,75164,74,3.7,5,18.0,No,Yes
+EMP1111,Employee_111,29,IT,Software Engineer,B.Com,5,2021,75285,65,1.9,4,15.0,No,No
+EMP1112,Employee_112,23,IT,Data Analyst,MBA,2,2023,52941,65,3.4,3,22.0,No,Yes
+EMP1113,Employee_113,34,OPERATIONS,Process Associate,MCA,8,2017,80569,68,2.2,5,58.0,Yes,No
+EMP1114,Employee_114,28,FINANCE,Accountant,MBA,9,2016,90800,74,4.0,8,16.0,No,No
+EMP1115,Employee_115,29,SALES,Sales Executive,MCA,5,2021,64769,85,2.8,3,27.0,Yes,No
+EMP1116,Employee_116,31,OPERATIONS,Process Associate,B.Tech,9,2016,85318,86,3.1,7,16.0,Yes,Yes
+EMP1117,Employee_117,28,FINANCE,Accountant,B.Com,9,2016,98830,79,3.3,5,17.0,No,No
+EMP1118,Employee_118,30,IT,BI Analyst,B.Tech,5,2020,76515,78,1.5,3,29.0,No,No
+EMP1119,Employee_119,27,OPERATIONS,Operations Analyst,B.Tech,0,2025,35234,68,2.5,3,49.0,No,No
+EMP1120,Employee_120,25,SALES,Sales Executive,MBA,3,2022,47406,60,3.8,4,55.0,No,No
+EMP1121,Employee_121,31,FINANCE,Financial Analyst,M.Tech,9,2017,92754,78,3.7,7,23.0,No,No
+EMP1122,Employee_122,29,OPERATIONS,Operations Analyst,B.Tech,5,2020,56260,64,3.2,3,59.0,Yes,Yes
+EMP1123,Employee_123,26,HR,Recruiter,B.Sc,5,2020,63330,80,1.9,3,50.0,No,No
+EMP1124,Employee_124,34,IT,Support Engineer,MCA,10,2015,104350,95,3.5,8,40.0,Yes,Yes
+EMP1125,Employee_125,29,IT,Software Engineer,B.Tech,4,2021,64238,81,3.6,6,49.0,Yes,Yes
+EMP1126,Employee_126,28,HR,HR Analyst,B.Com,0,2026,29090,65,3.0,4,12.0,No,Yes
+EMP1127,Employee_127,35,FINANCE,Financial Analyst,MBA,7,2019,85137,60,4.0,5,33.0,No,Yes
+EMP1128,Employee_128,25,OPERATIONS,Process Associate,MBA,4,2022,55031,70,2.5,5,59.0,No,Yes
+EMP1129,Employee_129,29,IT,Software Engineer,B.Tech,4,2021,65687,56,2.6,4,57.0,No,Yes
+EMP1130,Employee_130,27,SALES,Sales Executive,B.Sc,6,2019,74091,68,1.0,7,59.0,No,No
+EMP1131,Employee_131,23,HR,HR Executive,MCA,3,2023,55147,66,3.7,3,36.0,No,No
+EMP1132,Employee_132,33,IT,Software Engineer,B.Com,5,2021,75639,78,3.3,5,55.0,No,No
+EMP1133,Employee_133,25,IT,Software Engineer,B.Tech,3,2023,61411,55,1.7,4,48.0,No,Yes
+EMP1134,Employee_134,28,HR,Recruiter,MCA,2,2023,44472,45,1.6,4,22.0,Yes,Yes
+EMP1135,Employee_135,33,OPERATIONS,Operations Executive,B.Tech,6,2019,73458,75,2.3,4,10.0,Yes,No
+EMP1136,Employee_136,32,HR,Recruiter,MBA,7,2019,70387,100,3.6,5,22.0,No,Yes
+EMP1137,Employee_137,22,SALES,Sales Executive,B.Tech,3,2023,48766,62,2.8,5,23.0,No,Yes
+EMP1138,Employee_138,22,FINANCE,Accountant,M.Tech,1,2025,35166,58,2.4,4,26.0,No,No
+EMP1139,Employee_139,36,HR,HR Executive,B.Sc,9,2016,85688,100,2.2,8,41.0,No,Yes
+EMP1140,Employee_140,21,OPERATIONS,Operations Analyst,B.Sc,2,2023,36671,67,2.2,2,36.0,No,No
+EMP1141,Employee_141,27,OPERATIONS,Operations Executive,B.Tech,0,2025,33161,57,1.5,1,60.0,No,No
+EMP1142,Employee_142,33,IT,Software Engineer,B.Sc,7,2019,89848,80,2.0,6,45.0,No,Yes
+EMP1143,Employee_143,21,SALES,Sales Executive,MCA,2,2024,45777,64,2.1,5,7.0,No,Yes
+EMP1144,Employee_144,33,HR,Recruiter,M.Tech,9,2016,92814,71,3.5,5,32.0,No,No
+EMP1145,Employee_145,29,IT,Software Engineer,B.Sc,6,2020,78570,60,2.9,6,14.0,Yes,No
+EMP1146,Employee_146,33,IT,Software Engineer,B.Sc,9,2016,98456,100,2.3,8,55.0,Yes,Yes
+EMP1147,Employee_147,32,SALES,Account Manager,MBA,4,2022,57124,69,4.8,4,39.0,Yes,No
+EMP1148,Employee_148,32,SALES,Sales Executive,MCA,9,2017,90085,83,2.5,7,33.0,No,Yes
+EMP1149,Employee_149,28,IT,BI Analyst,B.Com,4,2022,70891,66,3.9,3,34.0,No,No
+EMP1150,Employee_150,29,IT,Software Engineer,B.Sc,6,2020,75777,81,4.3,4,34.0,Yes,No
+EMP1151,Employee_151,31,OPERATIONS,Process Associate,B.Sc,8,2017,78900,100,1.7,7,37.0,No,Yes
+EMP1152,Employee_152,26,IT,Support Engineer,MBA,4,2022,64677,72,3.1,5,11.0,Yes,Yes
+EMP1153,Employee_153,21,IT,Software Engineer,B.Tech,0,2025,38981,49,2.6,1,16.0,No,Yes
+EMP1154,Employee_154,30,SALES,Account Manager,MBA,9,2016,90876,81,2.5,6,53.0,No,Yes
+EMP1155,Employee_155,31,OPERATIONS,Operations Executive,Unknown,9,2016,82023,93,3.4,8,34.0,Yes,Yes
+EMP1156,Employee_156,27,IT,BI Analyst,MCA,0,2026,34393,49,2.5,2,25.0,No,No
+EMP1157,Employee_157,21,SALES,Account Manager,B.Tech,1,2024,43809,67,2.6,3,35.0,Yes,Yes
+EMP1158,Employee_158,32,FINANCE,Finance Executive,B.Com,5,2020,63093,47,2.9,4,28.0,Yes,No
+EMP1159,Employee_159,27,IT,Data Analyst,B.Com,8,2017,94160,77,2.7,5,24.0,Yes,No
+EMP1160,Employee_160,26,FINANCE,Finance Executive,MBA,7,2019,83445,82,2.1,6,41.0,No,No
+EMP1161,Employee_161,27,HR,HR Executive,B.Tech,4,2022,56240,80,3.6,6,8.0,No,No
+EMP1162,Employee_162,24,SALES,Sales Analyst,B.Com,0,2025,32937,47,3.8,1,32.0,Yes,Yes
+EMP1163,Employee_163,30,SALES,Account Manager,B.Com,6,2020,75488,58,3.0,4,48.0,No,No
+EMP1164,Employee_164,25,SALES,Sales Analyst,B.Com,4,2021,58190,64,2.7,6,24.0,No,No
+EMP1165,Employee_165,30,IT,Support Engineer,MBA,5,2020,69740,59,2.4,6,28.0,Yes,Yes
+EMP1166,Employee_166,33,FINANCE,Accountant,MBA,6,2020,77453,72,2.4,5,54.0,No,Yes
+EMP1167,Employee_167,30,HR,HR Analyst,MCA,2,2023,46478,61,4.9,4,53.0,Yes,No
+EMP1168,Employee_168,35,IT,Support Engineer,B.Tech,9,2017,96993,69,3.8,8,55.0,Yes,Yes
+EMP1169,Employee_169,26,IT,Support Engineer,MCA,2,2024,57394,69,2.3,5,36.0,No,Yes
+EMP1170,Employee_170,30,SALES,Sales Executive,B.Com,4,2021,54878,65,3.1,5,45.0,Yes,Yes
+EMP1171,Employee_171,28,SALES,Account Manager,B.Tech,5,2021,62643,81,2.7,6,40.0,No,Yes
+EMP1172,Employee_172,34,IT,Software Engineer,B.Tech,8,2018,87644,61,3.5,8,57.0,No,No
+EMP1173,Employee_173,32,SALES,Sales Analyst,B.Sc,4,2021,56432,57,3.4,4,38.0,Yes,No
+EMP1174,Employee_174,22,IT,BI Analyst,MCA,0,2025,42247,60,3.9,1,40.0,No,No
+EMP1175,Employee_175,31,SALES,Sales Executive,MBA,3,2023,58412,56,2.3,2,6.0,Yes,Yes
+EMP1176,Employee_176,30,IT,Data Analyst,MCA,4,2022,59276,65,3.1,3,19.0,No,Yes
+EMP1177,Employee_177,37,SALES,Sales Analyst,B.Com,9,2016,90311,82,1.6,5,38.0,No,No
+EMP1178,Employee_178,29,HR,Recruiter,B.Sc,9,2017,92458,84,2.0,8,40.0,No,Yes
+EMP1179,Employee_179,27,OPERATIONS,Operations Analyst,B.Tech,4,2022,49302,60,3.7,5,10.0,No,Yes
+EMP1180,Employee_180,33,IT,BI Analyst,B.Sc,6,2020,71638,74,2.2,6,43.0,Yes,No
+EMP1181,Employee_181,25,HR,Recruiter,B.Sc,3,2023,42555,56,2.3,3,46.0,No,Yes
+EMP1182,Employee_182,24,IT,Data Analyst,B.Tech,0,2026,40717,62,3.0,2,55.0,No,No
+EMP1183,Employee_183,23,OPERATIONS,Operations Executive,B.Tech,4,2022,61761,66,3.0,6,55.0,No,Yes
+EMP1184,Employee_184,33,OPERATIONS,Process Associate,B.Com,6,2020,74315,75,2.2,6,58.0,No,Yes
+EMP1185,Employee_185,28,IT,Support Engineer,MBA,9,2016,98650,100,1.0,7,16.0,No,Yes
+EMP1186,Employee_186,32,SALES,Sales Executive,M.Tech,9,2016,86625,71,2.3,5,7.0,Yes,No
+EMP1187,Employee_187,27,FINANCE,Accountant,M.Tech,5,2020,71979,84,4.0,6,49.0,Yes,No
+EMP1188,Employee_188,28,SALES,Account Manager,MBA,4,2021,52364,45,3.3,6,22.0,No,No
+EMP1189,Employee_189,27,SALES,Sales Analyst,B.Sc,3,2022,52309,45,4.1,2,44.0,No,No
+EMP1190,Employee_190,21,IT,BI Analyst,MBA,1,2025,43121,46,2.1,4,25.0,No,Yes
+EMP1191,Employee_191,24,IT,Support Engineer,MCA,3,2023,56626,52,3.0,5,19.0,No,No
+EMP1192,Employee_192,32,OPERATIONS,Process Associate,B.Tech,9,2017,86622,84,3.4,6,37.0,No,No
+EMP1193,Employee_193,36,OPERATIONS,Operations Analyst,B.Sc,9,2017,83146,85,3.2,7,39.0,Yes,No
+EMP1194,Employee_194,22,SALES,Account Manager,MCA,2,2023,39918,58,3.2,5,30.0,No,Yes
+EMP1195,Employee_195,37,HR,Recruiter,B.Sc,9,2017,84297,81,3.7,6,12.0,Yes,No
+EMP1196,Employee_196,26,HR,HR Analyst,B.Com,0,2026,29506,60,3.3,3,40.0,No,Yes
+EMP1197,Employee_197,27,FINANCE,Finance Executive,B.Com,7,2018,79370,84,3.3,4,52.0,No,Yes
+EMP1198,Employee_198,27,OPERATIONS,Operations Analyst,B.Tech,4,2022,50531,54,3.6,4,34.0,No,No
+EMP1199,Employee_199,28,OPERATIONS,Process Associate,B.Sc,3,2023,50672,60,3.4,3,27.0,Yes,No
+EMP1200,Employee_200,33,FINANCE,Finance Executive,B.Sc,7,2018,76845,75,3.7,6,46.0,No,Yes
